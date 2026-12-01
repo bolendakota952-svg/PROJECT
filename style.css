@@ -19,12 +19,3 @@
         button:hover {
             background-color: darkblue;
         }
-
-
-        .project-section {
-            background-color: thistle;
-            padding: 20px;
-            margin: 20px 0;
-            border: 2px solid red;
-            border-radius: 10px;
-        }
