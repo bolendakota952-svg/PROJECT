@@ -1,6 +1,6 @@
 
         body {
-            background-color: lightblue;
+            background-color: rgb(158, 66, 115);
             text-align: center;
             font-family: Arial;
             padding-top: 150px;
@@ -8,7 +8,7 @@
 
         button {
             background-color: blue;
-            color: white;
+            color: rgb(255, 0, 0);
             padding: 15px 30px;
             font-size: 20px;
             border: none;
@@ -17,5 +17,5 @@
         }
 
         button:hover {
-            background-color: darkblue;
+            background-color: rgba(18, 207, 172, 0.618);
         }
