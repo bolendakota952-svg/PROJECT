@@ -7,7 +7,7 @@
         }
 
         button {
-            background-color: rgb(110, 145, 127);
+            background-color: rgb(146, 174, 174);
             color: rgb(139, 219, 35);
             padding: 15px 30px;
             font-size: 20px;
@@ -17,5 +17,5 @@
         }
 
         button:hover {
-            background-color: rgba(18, 207, 172, 0.618);
+            background-color: rgba(14, 211, 229, 0.463);
         }
